@@ -258,8 +258,7 @@ class Buttons_Click(Buttons_Connect):
 # --- CLOSE-SUBLINK ---
     def close_sublink(self):
         self.get_sub_window.close()
-    
-
+    def close_all(self): kill_sing_box(); xray.kill_xray_core(); self.close_settings(); self.close_sublink(); super().close()
 # --- CLOSE-BUTTON ---
     def set_close_button(self):
         self.ui.closeButton.setText("")
@@ -267,10 +266,6 @@ class Buttons_Click(Buttons_Connect):
             QIcon("Themes_/images_/close_button_ico.png")
         )
         self.ui.closeButton.setIconSize(QSize(36, 36))
-        kill_sing_box()
-        xray.kill_xray_core()
-        self.close_settings()
-        self.close_sublink()
 
 
 # --- SET-THEMES ---
