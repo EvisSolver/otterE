@@ -15,7 +15,7 @@ class Buttons_Connect(UI):
 
 # --- GUI ---
     def connect_signals(self):
-        self.ui.closeButton.clicked.connect(self.close) # -- Close Button
+        self.ui.closeButton.clicked.connect(self.close_all) # -- Close Button
         self.ui.gearButton.clicked.connect(self.open_settings) # -- Settings Button
 
 

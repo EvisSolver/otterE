@@ -257,7 +257,7 @@ class Buttons_Click(Buttons_Connect):
         if self.settings_window is not None: self.settings_window.close()
 # --- CLOSE-SUBLINK ---
     def close_sublink(self):
-        self.get_sub_window.close()
+        if self.get_sub_window is not None: self.get_sub_window.close()
     def close_all(self): kill_sing_box(); xray.kill_xray_core(); self.close_settings(); self.close_sublink(); super().close()
 # --- CLOSE-BUTTON ---
     def set_close_button(self):
