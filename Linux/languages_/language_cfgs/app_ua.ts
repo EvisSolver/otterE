@@ -4,12 +4,11 @@
 
 <context>
     <name>Buttons_Click</name>
-
     <message>
         <source>Theme</source>
         <translation>Тема</translation>
     </message>
-
+    
     <message>
         <source>Language</source>
         <translation>Мова</translation>

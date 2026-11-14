@@ -3,21 +3,25 @@
 <TS version="2.1" language="ru_RU">
 <context>
     <name>Buttons_Click</name>
+
     <message>
         <location filename="../../gui_/gui_buttons_click.py" line="179"/>
         <source>Theme</source>
         <translation>Тема</translation>
     </message>
+
     <message>
         <location filename="../../gui_/gui_buttons_click.py" line="195"/>
         <source>Language</source>
         <translation>Язык</translation>
     </message>
+
     <message>
         <location filename="../../gui_/gui_buttons_click.py" line="209"/>
         <source>SubLink</source>
         <translation>Ввести ссылку</translation>
     </message>
+
     <message>
         <location filename="../../gui_/gui_buttons_click.py" line="221"/>
         <source>Changing the &quot;Theme&quot;</source>
@@ -26,22 +30,22 @@
 </context>
 <context>
     <name>Form</name>
+
     <message>
         <source>PushButton</source>
         <translation>Ввести</translation>
     </message>
-    <message>
-        <source>PushButton</source>
-        <translation>Вставить</translation>
-    </message>
+
     <message>
         <source>Paste subscription link...</source>
         <translation>Вставьте подписку(ссылку)</translation>
     </message>
+
     <message>
         <source>Settings</source>
         <translation>Настройки</translation>
     </message>
+
     <message>
         <source>$INFO</source>
         <translation>Описание</translation>
