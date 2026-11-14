@@ -10,6 +10,12 @@ translator = None
 def load_language(code):
     global translator
     app = QApplication.instance()
+
+    if code == "en":
+        if translator is not None:
+            app.removeTranslator(translator)
+            translator = None
+        return True
     new_translator = QTranslator(app)
 
     file_name = Path(__file__).parent / "language_cfgs" / f"app_{code}.qm"
