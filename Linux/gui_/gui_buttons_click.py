@@ -8,7 +8,6 @@ from qasync import asyncSlot
 from pathlib import Path
 
 from languages_.change_lang import load_language
-from load_local_servers_ import fill_server_list
 
 from core import settings, subscription, xray, storage
 
@@ -251,7 +250,16 @@ class Buttons_Click(Buttons_Connect):
             self.settings_window.ui.retranslateUi(self.settings_window)
             self.rebuild_settings_tree()
         if self.get_sub_window is not None: self.get_sub_window.ui.retranslateUi(self.get_sub_window)
-            
+
+
+# --- CLOSE-SETTINGS ---
+    def close_settings(self):
+        if self.settings_window is not None: self.settings_window.close()
+# --- CLOSE-SUBLINK ---
+    def close_sublink(self):
+        self.get_sub_window.close()
+    
+
 # --- CLOSE-BUTTON ---
     def set_close_button(self):
         self.ui.closeButton.setText("")
@@ -261,6 +269,8 @@ class Buttons_Click(Buttons_Connect):
         self.ui.closeButton.setIconSize(QSize(36, 36))
         kill_sing_box()
         xray.kill_xray_core()
+        self.close_settings()
+        self.close_sublink()
 
 
 # --- SET-THEMES ---
